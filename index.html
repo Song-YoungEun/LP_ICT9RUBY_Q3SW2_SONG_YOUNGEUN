@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Product Locator</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+
+body {
+    background: #0f172a;
+    color: white;
+}
+
+
+.navbar {
+    background: linear-gradient(to right, #1e3a8a, #2563eb);
+    padding: 15px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav-left {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-left a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.nav-title {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.search-box {
+    display: flex;
+    gap: 5px;
+}
+
+.search-box input {
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: none;
+}
+
+.search-box button {
+    background: #3b82f6;
+    border: none;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+
+.main {
+    height: calc(100vh - 70px);
+    background: url("https://i.pinimg.com/736x/11/e2/78/11e278449d1f5ed745a005f45555c798.jpg") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ===== OVERLAY ===== */
+.overlay {
+    background: rgba(15, 23, 42, 0.75);
+    width: 100%;
+    height: 100%;
+    padding: 30px;
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    gap: 20px;
+}
+
+
+.center-box {
+    grid-column: 1 / 4;
+    background: rgba(56, 189, 248, 0.9);
+    padding: 25px;
+    border-radius: 16px;
+    text-align: center;
+}
+
+.center-box h2 {
+    margin-bottom: 10px;
+}
+
+.center-box input {
+    width: 80%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+}
+
+
+.panel {
+    background: rgba(2, 6, 23, 0.8);
+    padding: 20px;
+    border-radius: 16px;
+}
+
+.panel h3 {
+    margin-bottom: 12px;
+    text-align: center;
+}
+
+.panel button {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    border: none;
+    background: #1e40af;
+    color: white;
+    cursor: pointer;
+}
+
+.panel button:hover {
+    background: #2563eb;
+}
+
+
+.store {
+    text-align: center;
+}
+
+.store img {
+    width: 90%;
+    margin-bottom: 10px;
+}
+
+.location {
+    font-size: 14px;
+    opacity: 0.85;
+}
+
+
+.footer {
+    grid-column: 1 / 4;
+    text-align: center;
+    font-size: 13px;
+    opacity: 0.7;
+}
+</style>
+</head>
+
+<body>
+
+
+<div class="navbar">
+    <div class="nav-left">
+        <a href="#">Shop</a>
+        <a href="#">Locate</a>
+    </div>
+
+    <div class="nav-title">Product Locator</div>
+
+    <div class="search-box">
+        <input type="text" placeholder="Search">
+        <button>Search</button>
+    </div>
+</div>
+
+
+<div class="main">
+<div class="overlay">
+
+    <!-- CENTER -->
+    <div class="center-box">
+        <h2>Want a gaming </h2>
+        <p>Enter your budget and let's find the right one for you!</p><br>
+        <input type="number" placeholder="Enter here...">
+    </div>
+
+    <!-- LEFT -->
+    <div class="panel">
+        <h3>Brand & Discounts</h3>
+        <button>Acer</button>
+        <button>Asus</button>
+        <button>Lenovo</button>
+        <button>Apply Discount</button>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="panel store">
+        <h3>Store Location</h3>
+         "VillMan"
+        <p class="location">
+            Cyberzone, SM City Fairview<br>
+            Quirino Highway, QC
+        </p>
+        <br>
+     "Silicon Valley"
+        <p class="location">
+            SM City North EDSA Annex<br>
+            Quezon City
+        </p>
+    </div>
+   
+    <div class="footer">
+        © Student Name
+    </div>
+
+</div>
+</div>
+
+</body>
+</html>
